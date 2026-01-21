@@ -1,3 +1,4 @@
+<div id="buttons-list"></div>
 <script>
 /* =========================
    🔧 Ultra-Verbose Debug Utils
@@ -131,7 +132,7 @@ function renderButtons(items = []) {
   const html = items.map((b) => {
     const id = Number(b.id);
     const safeName = esc(b.name);
-    const safeImg = b.img ? `<img class="rounded-md border border-gray-200 dark:border-gray-700 mt-1" src="${esc(b.img)}" alt="${safeName}">` : '';
+  const safeImg = b.img ? `<img class="rounded-md border border-gray-200 dark:border-gray-700 mt-1" src="${esc(b.img)}" alt="${safeName}">` : `<img class="rounded-md border border-gray-200 dark:border-gray-700 mt-1" src="https://example.com/logo.png" alt="Example Image">`;
     const promptText = b.prompt ? String(b.prompt) : (b.text ? String(b.text) : '');
     const safePrompt = esc(promptText);
     return [

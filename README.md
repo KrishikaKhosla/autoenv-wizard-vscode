@@ -1,25 +1,22 @@
 # AutoEnv Wizard (VS Code Extension)
 
-Spin up a ready-to-code environment from a plain-English prompt.
+AutoEnv Wizard is a VS Code extension that helps developers bootstrap
+ready-to-code project environments from plain-English prompts.
+
+## What it does
+You describe the kind of project you want, and AutoEnv Wizard scaffolds
+the environment directly inside your workspace.
 
 ## Features
 - Prompt-driven setup: describe your project and AutoEnv generates a plan.
 - Scaffolds folders and starter files.
-- Creates and configures a Python virtual environment (or Node project) automatically.
-- Installs dependencies and writes VS Code settings (`.vscode/settings.json`, `tasks.json`, `launch.json`).
+- Creates and configures a Python virtual environment or a Node.js project.
+- Installs dependencies and writes VS Code configuration files
+  (`.vscode/settings.json`, `tasks.json`, `launch.json`).
 - Optional Dev Container template.
-- Pluggable AI: swap the simple rules engine with any LLM provider.
+- Pluggable AI layer: replace the rules-based planner with any LLM provider.
 
-## Quick Start (Dev)
-1. Install dependencies: `npm install`
-2. Build: `npm run compile`
-3. Press `F5` in VS Code to launch the Extension Development Host.
-4. Run command **AutoEnv: New Project from Prompt** (`Ctrl/Cmd+Shift+P`).
-5. Enter a prompt like: `A FastAPI backend with PostgreSQL and pytest`.
-
-## Configure AI (Optional)
-Replace the mock planner in `src/aiPlanner.ts` with your LLM of choice. Provide API keys via environment variables and add a provider SDK.
-
-## Notes
-- The extension writes files to the **current workspace** folder. It will ask for confirmation before creating or overwriting anything.
-- Python support expects `python` on PATH. Node support expects `node` and `npm` on PATH.
+## Quick Start (Development)
+1. Install dependencies:
+   ```bash
+   npm install
